@@ -2,7 +2,7 @@
 {
 	"koth_viaduct"
 	{
-		"viewed"		"17"
+		"viewed"		"18"
 	}
 	"koth_badlands"
 	{

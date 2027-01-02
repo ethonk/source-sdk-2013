@@ -8805,6 +8805,13 @@ ConVar tf_debug_damage( "tf_debug_damage", "0", FCVAR_CHEAT );
 //-----------------------------------------------------------------------------
 int CTFPlayer::OnTakeDamage( const CTakeDamageInfo &inputInfo )
 {
+	// SPY ARENA: Check for backstab
+	if (SpyArena_BlocksDamage(inputInfo))
+	{
+		return 0;
+	}
+	
+	// Base
 	CTakeDamageInfo info = inputInfo;
 
 	bool bIsObject = info.GetInflictor() && info.GetInflictor()->IsBaseObject(); 
