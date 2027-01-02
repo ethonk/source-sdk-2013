@@ -4242,6 +4242,9 @@ void CTFPlayer::GiveDefaultItems()
 	{
 		// Give a builder weapon for each object the playerclass is allowed to build
 		ManageBuilderWeapons( pData );
+		
+		// SPY ARENA: take away everything that isn't allowed
+		SpyArena_SetupSpy( this );
 	}
 
 	// Weapons that added greater ammo than base require us to now fill the player up to max ammo
