@@ -6,7 +6,7 @@
 bool SpyArena_BlocksDamage( const CTakeDamageInfo &info )
 {
     // Validate mode
-    if ( !spy_arena.GetBool() )
+    if ( !ethonks_spy_arena.GetBool() )
     {
         return false;
     }

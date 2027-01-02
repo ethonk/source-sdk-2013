@@ -6,7 +6,7 @@
 class CTFPlayer;
 class CTakeDamageInfo;
 
-extern ConVar spy_arena;
+extern ConVar ethonks_spy_arena;
  
 bool SpyArena_BlocksDamage( const CTakeDamageInfo &info );
 

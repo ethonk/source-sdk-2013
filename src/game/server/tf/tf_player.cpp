@@ -6743,7 +6743,7 @@ void CTFPlayer::ResetPlayerClass( void )
 void CTFPlayer::HandleCommand_JoinClass( const char *pClassName, bool bAllowSpawn /* = true */ )
 {
 	// SPY ARENA: Only spy is allowed
-	if (spy_arena.GetBool())
+	if (ethonks_spy_arena.GetBool())
 	{
 		pClassName = "spy"; // no matter what class is chosen, it will be spy. TODO: skip this step entirely
 	}

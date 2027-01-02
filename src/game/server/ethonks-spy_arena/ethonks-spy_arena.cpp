@@ -3,7 +3,7 @@
 #include "ethonks-spy_arena.h"
 #include "tier0/memdbgon.h"   // always last
 
-ConVar spy_arena( "spy_arena", "1", FCVAR_NOTIFY, "Turns the Spy Arena rules on" );
+ConVar ethonks_spy_arena( "spy_arena", "1", FCVAR_NOTIFY, "Turns the Spy Arena rules on" );
 
 // CONFIG: the only weapons a Spy gets to keep.
 static const int ALLOWED_WEAPONS[] =
@@ -25,7 +25,7 @@ static bool IsAllowed( int iWeaponID )
 // Removes every weapon that isn't in ALLOWED_WEAPONS.
 void SpyArena_SetupSpy( CTFPlayer *pPlayer )
 {
-    if ( !spy_arena.GetBool() )
+    if ( !ethonks_spy_arena.GetBool() )
         return;
 
     // Hold the knife first, so we never delete the weapon in hand.
