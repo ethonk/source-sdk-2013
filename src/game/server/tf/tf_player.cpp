@@ -6,6 +6,7 @@
 //=============================================================================
 
 #include "cbase.h"
+#include "ethonks-spy_arena/ethonks-spy_arena.h"
 #include "tf_player.h"
 #include "tf_gamerules.h"
 #include "tf_gamestats.h"
@@ -6738,6 +6739,12 @@ void CTFPlayer::ResetPlayerClass( void )
 //-----------------------------------------------------------------------------
 void CTFPlayer::HandleCommand_JoinClass( const char *pClassName, bool bAllowSpawn /* = true */ )
 {
+	// SPY ARENA: Only spy is allowed
+	if (spy_arena.GetBool())
+	{
+		pClassName = "spy"; // no matter what class is chosen, it will be spy. TODO: skip this step entirely
+	}
+	
 	VPROF_BUDGET( "CTFPlayer::HandleCommand_JoinClass", VPROF_BUDGETGROUP_PLAYER );
 	if ( TFGameRules()->State_Get() == GR_STATE_GAME_OVER )
 	{

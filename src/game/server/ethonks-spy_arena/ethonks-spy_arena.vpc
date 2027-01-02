@@ -1,0 +1,10 @@
+﻿$Project
+{
+	$Folder	"Spy Arena"
+	{
+		$File	"ethonks-spy_arena\ethonks-spy_arena.h"
+		$File	"ethonks-spy_arena\ethonks-spy_arena.cpp"
+		$File	"ethonks-spy_arena\ethonks-spy_arena_rules.cpp"
+		$File	"ethonks-spy_arena\ethonks-spy_arena_modifiers.cpp"
+	}
+}
