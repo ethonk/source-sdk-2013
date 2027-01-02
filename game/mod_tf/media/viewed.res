@@ -14,6 +14,6 @@
 	}
 	"arena_lumberyard"
 	{
-		"viewed"		"7"
+		"viewed"		"10"
 	}
 }

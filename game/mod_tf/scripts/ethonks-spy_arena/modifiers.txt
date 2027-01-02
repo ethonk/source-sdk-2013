@@ -2,21 +2,62 @@
 {
     "movement_common_speedbonus"
        {
-       	"name"		"Swiftness"
-       	"rarity"	"common"
+       	"name"		                    "Swiftness"
+       	"rarity"	                    "common"
        	"attributes"
        	{
-       		"move speed bonus"		"1.05"
+       		"move speed bonus"		        "1.25"
        	}
        }
         
     "movement_rare_speedbonus"
     {
-    	"name"		"Happy Feet"
-    	"rarity"	"rare"
+    	"name"		                    "Happy Feet"
+    	"rarity"	                    "rare"
     	"attributes"
     	{
-    		"move speed bonus"		"1.15"
+    		"move speed bonus"		        "2.0"
+    	}
+    }
+
+    "cloak_common_earn"
+    {
+        "name"			                "Invis Watch"
+        "rarity"		                "common"
+        "grants"		                "watch"
+        "only_without"	                "watch"
+    }
+    
+    "cloak_common_recharge"
+    {
+       "name"                          "Quick Cloak"
+       "rarity"                        "common"
+       "grants"                        "watch"
+       "attributes"
+       {
+           "cloak regen rate increased"    "1.5"
+       }
+    }
+    
+    "cloak_rare_recharge"
+    {
+        "name"                          "Overclock"
+        "rarity"                        "rare"
+        "grants"                        "watch"
+        "attributes"
+        {
+        	"cloak regen rate increased"    "2.0"
+        }
+    }
+    
+    "cloak_rare_duration"
+    {
+    	"name"			                "Deep Cloak"
+    	"rarity"		                "rare"
+    	"grants"		                "watch"
+    	"attributes"
+    	{
+    		"cloak consume rate decreased"  "0.5"
     	}
     }
 
@@ -24,10 +65,11 @@
 	{
 		"name"		                    "Lunge"
 		"rarity"                        "Unique"
+		"slot"                          "knife"
 		"attributes"
 		{
-			"increased jump height"		"1.5"
-			"head scale"			    "2.5"
+			"increased jump height"		    "1.5"
+			"head scale"			        "2.5"
 		}
 	}
 	
@@ -35,10 +77,11 @@
     {
     	"name"		                    "Charge"
     	"rarity"                        "Unique"
+    	"slot"                          "knife"
     	"attributes"
     	{
-    		"increased jump height"		"1.5"
-    		"head scale"			    "2.5"
+    		"increased jump height"		    "1.5"
+    		"head scale"			        "2.5"
     	}
     }
     
@@ -46,9 +89,10 @@
     {
     	"name"		                    "Multi Swing"
     	"rarity"                        "Unique"
+    	"slot"                          "knife"
     	"attributes"
     	{
-    		"fire rate bonus"		    "0.25"
+    		"fire rate bonus"		        "0.25"
     	}
     }
 }

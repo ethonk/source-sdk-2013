@@ -6,5 +6,6 @@
 		$File	"ethonks-spy_arena\ethonks-spy_arena.cpp"
 		$File	"ethonks-spy_arena\ethonks-spy_arena_rules.cpp"
 		$File	"ethonks-spy_arena\ethonks-spy_arena_modifiers.cpp"
+		$File	"ethonks-spy_arena\ethonks-spy_arena_loot.cpp"
 	}
 }

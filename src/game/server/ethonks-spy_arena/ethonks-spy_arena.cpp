@@ -8,8 +8,7 @@ ConVar ethonks_spy_arena( "spy_arena", "1", FCVAR_NOTIFY, "Turns the Spy Arena r
 // CONFIG: the only weapons a Spy gets to keep.
 static const int ALLOWED_WEAPONS[] =
 {
-    TF_WEAPON_KNIFE,
-    TF_WEAPON_INVIS,   // the invisibility watch
+    TF_WEAPON_KNIFE
 };
 
 static bool IsAllowed( int iWeaponID )
@@ -34,7 +33,17 @@ void SpyArena_SetupSpy( CTFPlayer *pPlayer )
     for ( int i = 0; i < pPlayer->WeaponCount(); i++ )
     {
         CTFWeaponBase *pWeapon = dynamic_cast< CTFWeaponBase * >( pPlayer->GetWeapon( i ) );
-        if ( pWeapon && !IsAllowed( pWeapon->GetWeaponID() ) )
+        if ( !pWeapon )
+        {
+            continue;
+        }
+        
+        int iWeaponID = pWeapon->GetWeaponID();
+        bool bEarned = iWeaponID == TF_WEAPON_INVIS && SpyArena_HasGear( pPlayer, "watch" );
+        
+        if ( !IsAllowed( iWeaponID ) && !bEarned )
+        {
             pPlayer->TFWeaponRemove( pWeapon->GetWeaponID() );
+        }
     }
 }

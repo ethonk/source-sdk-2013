@@ -1,0 +1,26 @@
+"SpyLoot"
+{
+	"seconds_between_drops"		"30"
+	"keep_between_rounds"		"0"
+	"cloak_seconds"				"5"
+	"cloak_recharge"			"0.7"
+ 
+	"rounds"
+	{
+		"1"
+		{
+			"0"		{ "common" "100" }
+		}
+		"2"
+		{
+			"0"		{ "rare" "100" }
+			"30"	{ "common" "100" }
+			"240"	{ "rare" "100" }
+		}
+		"3"
+		{
+			"0"		{ "unique" "100" }
+			"30"	{ "common" "65" "rare" "35" }
+		}
+	}
+}

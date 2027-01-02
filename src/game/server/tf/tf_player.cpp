@@ -4890,6 +4890,12 @@ void CTFPlayer::ManageRegularWeapons( TFPlayerClassData_t *pData )
 //-----------------------------------------------------------------------------
 CEconItemView *CTFPlayer::GetLoadoutItem( int iClass, int iSlot, bool bReportWhitelistFails )
 {
+	// SPY ARENA: only vanilla weapons are allowed, hats stay the same though
+	if ( ethonks_spy_arena.GetBool() && !IsMiscSlot( iSlot ) )
+	{
+		return TFInventoryManager()->GetBaseItemForClass( iClass, iSlot );
+	}
+	
 	if ( TFGameRules()->IsInItemTestingMode() )
 	{
 		CEconItemView *pItem = ItemTesting_GetTestItem( iClass, iSlot );
