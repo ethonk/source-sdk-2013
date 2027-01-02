@@ -1,0 +1,54 @@
+"SpyModifiers"
+{
+    "movement_common_speedbonus"
+       {
+       	"name"		"Swiftness"
+       	"rarity"	"common"
+       	"attributes"
+       	{
+       		"move speed bonus"		"1.05"
+       	}
+       }
+        
+    "movement_rare_speedbonus"
+    {
+    	"name"		"Happy Feet"
+    	"rarity"	"rare"
+    	"attributes"
+    	{
+    		"move speed bonus"		"1.15"
+    	}
+    }
+
+	"knife_unique_lunge"
+	{
+		"name"		                    "Lunge"
+		"rarity"                        "Unique"
+		"attributes"
+		{
+			"increased jump height"		"1.5"
+			"head scale"			    "2.5"
+		}
+	}
+	
+	"knife_unique_charge"
+    {
+    	"name"		                    "Charge"
+    	"rarity"                        "Unique"
+    	"attributes"
+    	{
+    		"increased jump height"		"1.5"
+    		"head scale"			    "2.5"
+    	}
+    }
+    
+    "knife_unique_rapidfire"
+    {
+    	"name"		                    "Multi Swing"
+    	"rarity"                        "Unique"
+    	"attributes"
+    	{
+    		"fire rate bonus"		    "0.25"
+    	}
+    }
+}
