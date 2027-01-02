@@ -1,0 +1,4242 @@
+<!-- dmx encoding keyvalues2 1 format dmx 1 -->
+"PlayerStats"
+{
+	"id" "elementid" "95da3500-b565-4cd9-8054-4e84e146521d"
+	"aClassStats" "element_array" 
+	[
+		"ClassStats_t"
+		{
+			"id" "elementid" "2aa085b3-9d29-45c0-9727-19a550a287df"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "05a6f06a-59f2-4666-aa49-b94740f720df"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "8accfd2c-ad10-468b-a4ac-5dbd0bbc5dcf"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Scout"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "1"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "0461a123-c380-4010-8d7e-cdf7cacd5a56"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "028a148d-1206-438f-b048-53277ac4ed19"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		},
+		"ClassStats_t"
+		{
+			"id" "elementid" "50919f09-3246-4a1f-8eae-c3ad5cc9866a"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "aa78f891-7bb0-4fdf-b2f6-011611ec2553"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "92381722-aa31-4f92-ab9c-c2ab7b9a54f4"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Sniper"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "2"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "51c8b2e6-56a9-499d-b209-f2394c158705"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "bb3fde39-a159-4ea9-bf28-d140cee2b3f9"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		},
+		"ClassStats_t"
+		{
+			"id" "elementid" "618ae3b8-7d15-43ce-8ac5-c17c8e4c5e91"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "fe46374d-b2be-45bd-b8fd-f5bf20e4f511"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "4205539c-ee51-4e0b-bfd0-6a79a1231b3d"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Soldier"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "3"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "bc033fab-aca1-48d2-a3ea-90c1ad569e2b"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "b728e698-7e3a-43e3-a018-90c824db5ae7"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		},
+		"ClassStats_t"
+		{
+			"id" "elementid" "9c4aa79a-5357-4b7e-af1a-58af18bcf9e7"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "28f24c11-9efb-4642-8079-ea76976276f0"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "6129c487-5e1a-4c8a-8b60-7f74cc6d0f99"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Demoman"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "4"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "9b8545eb-7cbe-47d1-ab49-b0f132680b58"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "f21c6fd9-7cb3-47d6-964d-96d8f71b6172"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		},
+		"ClassStats_t"
+		{
+			"id" "elementid" "cedb15c7-13a1-49c2-9f08-0b904ade7991"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "d64e3814-5a94-43ea-ab03-9121e9e67782"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "3ab091c6-23d0-443b-9e41-7e2a19e2d91c"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Medic"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "5"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "636b7abd-a49e-4ba1-88b1-2da7cea56862"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "94fe71a5-9e2b-4214-b448-e0eefcdb3b70"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		},
+		"ClassStats_t"
+		{
+			"id" "elementid" "5dc95657-e420-403a-9cb2-4238a86ee73c"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "e0165fc7-f1d3-4a8b-8b45-42b79fe251bc"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "234a7c0b-be41-4d19-b02f-0be69cd7332d"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Heavy"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "6"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "89270952-af35-40c3-8697-c4d3b99eb2a7"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "1da5c975-77db-44d1-a121-284589406c5f"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		},
+		"ClassStats_t"
+		{
+			"id" "elementid" "6b7941eb-b044-4028-aa5b-884d3ffacb1f"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "283f10ea-4e7a-44b9-b926-03b9b60bff3d"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "8d582b5d-caa9-44b1-9ba4-2e526b693a4d"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Pyro"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "7"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "83a315ea-45b4-4a82-b8e4-7abc97e4415b"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "bd8f24ac-545f-4ae6-9d4b-4b528d8a4ce3"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		},
+		"ClassStats_t"
+		{
+			"id" "elementid" "2e6e04a9-5ac8-47ad-8cda-3403bfad6122"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "705d02bc-c842-4f6c-adc8-f4595b964a02"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "f9b4a4a6-99ea-4d1d-a17f-f2063becea43"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Spy"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "8"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "65a8304b-4fcc-402d-9940-d04a2237850e"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "a94dfa5d-8a7e-47a7-a475-e25366ad3ed9"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		},
+		"ClassStats_t"
+		{
+			"id" "elementid" "5b8635d3-4fd0-4bb8-a3f6-08878eab9430"
+			"accumulated" "RoundStats_t"
+			{
+				"id" "elementid" "33068568-0035-4e0d-b799-eecebdee836c"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"accumulatedmvm" "RoundStats_t"
+			{
+				"id" "elementid" "bf2a1013-1bfe-4d1c-8d87-53c1a5e8ea30"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"comment: classname" "string" "Engineer"
+			"iNumberOfRounds" "int" "0"
+			"iPlayerClass" "int" "9"
+			"max" "RoundStats_t"
+			{
+				"id" "elementid" "e08c6c69-7af9-45b2-a760-99b862323e7f"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+			"maxmvm" "RoundStats_t"
+			{
+				"id" "elementid" "01cc76aa-9e5c-4c20-95e4-53fa0e17cfaf"
+				"iBackstabs" "int" "0"
+				"iBlastDamage" "int" "0"
+				"iBonusPoints" "int" "0"
+				"iBuildingsBuilt" "int" "0"
+				"iBuildingsDestroyed" "int" "0"
+				"iDamageDealt" "int" "0"
+				"iDominations" "int" "0"
+				"iFireDamage" "int" "0"
+				"iHeadshots" "int" "0"
+				"iHealthPointsHealed" "int" "0"
+				"iHealthPointsLeached" "int" "0"
+				"iKillAssists" "int" "0"
+				"iNumberOfKills" "int" "0"
+				"iNumDeaths" "int" "0"
+				"iNumInvulnerable" "int" "0"
+				"iNumShotsFired" "int" "0"
+				"iNumShotsHit" "int" "0"
+				"iNumTeleports" "int" "0"
+				"iPlayTime" "int" "0"
+				"iPointCaptures" "int" "0"
+				"iPointDefenses" "int" "0"
+				"iPointsScored" "int" "0"
+				"iRevenge" "int" "0"
+				"iSentryKills" "int" "0"
+			}
+			
+		}
+	]
+	"aMapStats" "element_array" 
+	[
+		"MapStats_t"
+		{
+			"id" "elementid" "907da38b-ddbe-4bbe-9d29-4096b9e690d2"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "63a18dec-add7-4b61-9319-51a38d054367"
+				"iPlayTime" "int" "25"
+			}
+			
+			"comment: mapname" "string" "koth_viaduct"
+			"iMapID" "int" "1114120"
+			"iNumberOfRounds" "int" "14"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "50959d99-ffb8-474a-928b-170b6ecd1b29"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d11f895e-aa26-49fc-ad09-cb9bb3879adc"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_gorge"
+			"iMapID" "int" "1114113"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "ad2f45d7-e731-4584-9701-e421937630e1"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "414f8e3c-1733-4dff-aaed-457b9d34b249"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_badlands"
+			"iMapID" "int" "1114114"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "38ad7adc-8c13-4ad0-95a0-5bbb6618b306"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2d5df4a6-d9dd-49c7-967f-7349efe50c3f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_vanguard"
+			"iMapID" "int" "1114115"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "c3aa27e9-06b7-46ab-9572-19c29a6afefc"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "56e371aa-991c-44d6-be89-6bca7bbffd4d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_granary"
+			"iMapID" "int" "1114116"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a5233cb9-15b6-474f-8420-01abd8c7604a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "03c826ff-94fd-42e4-8a7c-be6243a98607"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_foundry"
+			"iMapID" "int" "1114117"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7ec0c82d-1b12-4823-9885-09cff26b7fa1"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "87c8e1c1-3a1a-4659-aa1d-e2051cd04311"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_gullywash_final1"
+			"iMapID" "int" "1114118"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "1558a8b9-af72-4216-a8fc-fdec549d2b1b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "9f4707d9-e86f-4f86-b83c-53a5b9ac2038"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_snakewater_final1"
+			"iMapID" "int" "1114119"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "19a33b69-1a41-450d-bc08-d3f73fb8e159"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "534fd2cf-d0d8-4028-bf50-ccec4ec7108e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_gravelpit"
+			"iMapID" "int" "131075"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a54fd352-69b1-47a6-b5ba-9833f2e83ffb"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2997190c-b926-4205-95ee-649beb5bac81"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_dustbowl"
+			"iMapID" "int" "131072"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "89d9086d-39e5-4422-9a4c-2432df89cc60"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "6060cc10-0941-46ba-a4ef-141ebc0b9392"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_well"
+			"iMapID" "int" "262150"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "4d0e414f-072d-4923-8c54-49a0e11357e5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "9a57a978-0901-42d1-87f6-01384d38fd07"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_2fort"
+			"iMapID" "int" "65536"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "dcc924a5-e1f8-4e87-9554-7d311f765088"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f531103b-9006-4935-8ee0-31f8b058b5fd"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "tc_hydro"
+			"iMapID" "int" "1048578"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "d6acacc8-421d-45ce-ac1b-8aabb9ba252f"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "248c8754-8a08-4344-8ea8-e6ce59f2b4ea"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_well"
+			"iMapID" "int" "65540"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "dbd8bce1-9f7e-4af5-a0a9-c2562d5192bc"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "ee41e73e-9c4c-4a58-a38a-0d06ff2355bb"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_goldrush"
+			"iMapID" "int" "2"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "d1bb3807-d097-4d8e-a438-20e0dd878749"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "b301827c-c598-458e-9afa-64b203a83e77"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_fastlane"
+			"iMapID" "int" "262147"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2880bd21-b399-4b2c-9813-217c046cc3c7"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "943ccfba-e004-416a-8b29-089d434a84a7"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_turbine"
+			"iMapID" "int" "1114125"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8eb31711-0bfc-44a2-a148-18418837687e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1f852a1e-11d1-46a7-988f-98f888fd3c18"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_badwater"
+			"iMapID" "int" "1114124"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "93e08db5-5c07-44a8-ae5c-aa5baabc4bc7"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d164cdb0-8c7b-412f-bd1d-acc03d9922d2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_steel"
+			"iMapID" "int" "131078"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6a462387-39ea-4e01-b473-293989e6dd96"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "21ab31dc-9eff-4eb3-b9bd-6851cee817f0"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_egypt_final"
+			"iMapID" "int" "131073"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "87eab42a-60a1-4e6b-a338-282b83ce1b1d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "6153e9c0-4140-4afe-8df2-3272fbb5c29e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_junction_final"
+			"iMapID" "int" "131076"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7a703d21-f5c5-42be-83ac-6b46ea7599b5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "31d802ba-ed56-41e0-a5a1-49ed87c22eac"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_pipeline"
+			"iMapID" "int" "327681"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "830cd909-7975-49bd-b293-3de1dbabd08b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "8185f9c9-bd5a-4fe0-a4ad-e28d220a1562"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_hoodoo_final"
+			"iMapID" "int" "3"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "5f7c2fd6-d18d-40d9-9fff-fb7a1b9fafb4"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "84ab5b83-1933-4515-9c45-16e0090a1856"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_sawmill"
+			"iMapID" "int" "196612"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "85338516-0001-489e-8661-984c33c29227"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "aacb9d18-f565-4b02-b5a9-6cf864666126"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_nucleus"
+			"iMapID" "int" "196611"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "1d42cc80-1af2-4f36-8638-b1c5ec814075"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "8d5f59c1-945d-4606-9419-5e3f1179d930"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_sawmill"
+			"iMapID" "int" "65538"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "68ed6480-6a43-420c-9c19-0605da1045e3"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "9a86715a-8cf1-44be-b232-6858a2a9fdcf"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_yukon_final"
+			"iMapID" "int" "262151"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "d55e15e8-64be-460f-bbd7-56627f5be321"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d9337dfa-da1f-430e-87e3-37d6b902c312"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_harvest_final"
+			"iMapID" "int" "196609"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "46a6b082-8ca8-473a-9987-f2862cbf319a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1ebc0ff8-d016-4c3a-8e1c-b0abb3a0ad76"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_doublecross"
+			"iMapID" "int" "65537"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6b9d91dd-4570-4b10-be1e-2694279631de"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a17fee8b-78d7-4b68-88d6-8d51ced6b859"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_freight_final1"
+			"iMapID" "int" "262148"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8228c68b-aef1-47f2-a1b4-20e4f3a36bf5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "4f23a43c-392c-403b-9d5a-b99d9aa03bf0"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_upward"
+			"iMapID" "int" "5"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "4f7120e7-0cb0-45c0-b509-8e765323e121"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "777d0437-2ebc-4d34-8f41-65b04ce4b491"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_hightower"
+			"iMapID" "int" "327680"
+			"iNumberOfRounds" "int" "1"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a79fb494-28ac-4ff4-9b04-6600b46882d6"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "711ebaa0-788f-4c51-bbf7-8e4741d1a356"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_thundermountain"
+			"iMapID" "int" "4"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "c9bb9d00-12cf-4568-a75b-075993fcff2b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "aa18e218-c1a2-43b4-8ce7-89b9c5eb5e4b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_coldfront"
+			"iMapID" "int" "262146"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0f5cae75-c40b-40c4-b3f3-7728ec1dd125"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "dbb0c523-10b6-4035-825e-7c386454fa26"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_mountainlab"
+			"iMapID" "int" "131077"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "17586a62-bfbd-4c2c-ba7f-ca3d4d586e52"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "31b44b35-4024-47f8-a3b5-affe59aadf9d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_degrootkeep"
+			"iMapID" "int" "1048579"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "37a87763-ca8a-42c6-a86e-1508627fab2e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c29c68f7-d31b-40ff-9d43-18a206590b38"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_5gorge"
+			"iMapID" "int" "262144"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "561d77c8-5cc8-4784-85a9-769e9fec7228"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a96c5c11-fe43-45e7-bf6c-1f64d92bf02f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_frontier_final"
+			"iMapID" "int" "1"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "36cae3f7-55bb-4511-9d92-f8b79b977a9e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e347ece8-57a3-43f7-99cf-b172156e1ed0"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_nightfall_final"
+			"iMapID" "int" "327682"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "ad988ef9-36ea-4f90-b37a-380c4d7db635"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "577afd8f-e9c7-487f-85b9-86c01a77e0c6"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_lakeside_final"
+			"iMapID" "int" "196610"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "14d98b58-ed3e-452a-a0fd-0a94817e612d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a0616cc7-0ee6-44ba-b25d-e62d773a546f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_badlands"
+			"iMapID" "int" "196608"
+			"iNumberOfRounds" "int" "1"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "65c4c5a5-ebf1-4b85-8fdb-36668fef9be1"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "8404ca48-a8d7-46a8-8040-14a436c72ffc"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_barnblitz"
+			"iMapID" "int" "6"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8242e57d-5797-4c7a-8e9f-e5ecfb0bb6a6"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c9722019-8324-480f-92cf-5a697659cb6d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "sd_doomsday"
+			"iMapID" "int" "1048576"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "33223cf1-f11e-4142-8289-4537b66630e0"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "92b08094-af5d-49a2-9357-9a2d3eda1d6e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_king"
+			"iMapID" "int" "196614"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "46c9bad4-2f87-4d4a-b39f-c46f3082d194"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "9cb7cefe-2637-4bc9-a9fa-06c355320ccb"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_standin_final"
+			"iMapID" "int" "262155"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "027e2258-fa0c-46d9-a35a-fedc096f32ba"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "02cbf1b5-678f-4cec-9a50-52639330c426"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_process_final"
+			"iMapID" "int" "1114112"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "cdc71760-7112-4cf3-acfc-9bd7f9960e09"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "aae8fe80-9b3d-48b5-a21f-50c1e7e04677"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_sunshine"
+			"iMapID" "int" "1114121"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8fec7ccb-1820-4f34-b44c-fa5a597d7c0d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "57daa6c0-3c51-4346-a7bd-37016c73f7a9"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_metalworks"
+			"iMapID" "int" "1114122"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "42320922-5b09-4c48-b92e-a4389422497c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "cedcfd1c-7d3c-4f6b-b4a5-7bf412628614"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_swiftwater_final1"
+			"iMapID" "int" "1114123"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8cb4371e-26ef-4169-9150-2df714074cf7"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a00b35b2-0272-49af-a9ef-0efbfbf0a7e4"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pass_brickyard"
+			"iMapID" "int" "917504"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "43e9266c-626c-42a9-83ea-f4f58603ac26"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "ea965233-b600-4b4b-aaee-38adc211f308"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pass_timbertown"
+			"iMapID" "int" "917505"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a95016b5-6660-4335-89f4-8cb46e8acb98"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "6737b125-e0d4-4f92-b78b-04283938a195"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pass_district"
+			"iMapID" "int" "917506"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "1f2c772b-bbfe-4d3c-ba0c-b090ce7f0cae"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "b683118c-74d9-4698-85d9-a2778ee5bae2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_landfall"
+			"iMapID" "int" "851974"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0402fdc5-7dbd-4cad-b977-a32947a52ad5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "3ac0b521-8695-4c43-85c4-817143cf66df"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_snowplow"
+			"iMapID" "int" "1048580"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7e2ff64c-8ad2-4c30-8005-05b957241e4b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "0a06d93e-d4ba-452d-a0c8-ddb1ec22c5de"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_2fort_invasion"
+			"iMapID" "int" "983040"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "252eb752-63c8-42a4-8a61-216f872c3b5c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "44dd4d39-cb36-4f44-9568-8c13915bee79"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_powerhouse"
+			"iMapID" "int" "851971"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "5dd4f030-55e9-43c4-aa32-494d3c075a8a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e4b6bd5a-865e-4a11-9d54-0e220be347dc"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_suijin"
+			"iMapID" "int" "851970"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "70c40345-99da-42df-85c1-aabcb198350d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1805173d-41b4-4ebf-822c-4a8654139afa"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_probed"
+			"iMapID" "int" "983043"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a2f85b26-06a6-433c-9c4a-1dfd59a73c3e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "30688617-09e7-405b-8522-7eda9be8a9cf"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_highpass"
+			"iMapID" "int" "851975"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e2c60582-3968-470d-ba4c-cba233843891"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f83d196b-48e7-40f3-9b5f-57cbc30cf46e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_cactuscanyon"
+			"iMapID" "int" "7"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0c4eb321-a8da-4577-9987-0a976c777052"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "009d34cb-b32d-4a7d-8629-ee2440cf4066"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_borneo"
+			"iMapID" "int" "851969"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "19c9862c-10e1-4978-ab84-18880cd8b23e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d65d08cd-cd7b-478b-8223-bc3cc58d33f8"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_snowycoast"
+			"iMapID" "int" "851972"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "587e6825-ce31-4c4e-b28d-04f1541203f5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "66c7b85a-17d2-4c57-97fb-83797f844cdc"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_watergate"
+			"iMapID" "int" "1048577"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e37cbe56-bc7e-4e9c-bfc1-a2321b8e1055"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f662a205-1a30-4814-ab93-df2c16c8ca0f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_watchtower"
+			"iMapID" "int" "655360"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6156d0fa-be73-4324-bf78-bf316613b50f"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "20ae5d64-2d32-4ccc-84c1-339798accbcb"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_offblast_final"
+			"iMapID" "int" "655361"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a3c0713e-f280-4ff3-84a6-5be0b96b7954"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "10451398-9bd2-4862-a1be-d0d835edb663"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_badlands"
+			"iMapID" "int" "655362"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e85f65ec-c949-4559-8a26-18a44cba8a4c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "35e25f4a-0ba0-47e4-816d-441445bfc0bd"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_granary"
+			"iMapID" "int" "655363"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "c9f8f0e6-8430-4580-bf7e-a1a09919e401"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "61e4c617-b185-46ba-96c0-0b5fb382f371"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_lumberyard"
+			"iMapID" "int" "655364"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "230d0052-ffaf-42cc-b26d-8e66e328ed6a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c0e95d3f-5b7e-421e-8231-c908cffdb78f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_nucleus"
+			"iMapID" "int" "655365"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "4a42dba1-ca12-4eb3-aa2c-ccdf05d4b0c8"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "4d680ae7-b0f8-47e9-a7f8-a2e3009e5e1a"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_ravine"
+			"iMapID" "int" "655366"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "fbdc8628-af67-4e1b-8cdc-6375008865b9"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "9910b132-e07f-437d-bf78-b5911b8acc8d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_sawmill"
+			"iMapID" "int" "655367"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "52508325-4bdb-4f6f-8e27-0d0e6b7c6e9a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "996825f4-66a7-4168-aea5-8771ae0e57d4"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_well"
+			"iMapID" "int" "655368"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "44b34341-c431-435e-9377-49953d889fe0"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "fd876132-fdb4-402c-ade8-cc37c84b926b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_byre"
+			"iMapID" "int" "983042"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "5dd3ac02-f060-4c78-8257-4a244000fcb2"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "6c6a1ce0-2371-4e7b-8ad8-5fdabb5e33fe"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_gorge_event"
+			"iMapID" "int" "1245190"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "bf81ac59-93cf-49d0-9918-cca0ae60cd9a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c1d54755-782b-4141-bf54-d3c942899b88"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_sunshine_event"
+			"iMapID" "int" "1245191"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "d8d1825e-0097-4ccd-b824-84ec0d76c29b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1b79d374-021d-4364-9f0b-baa52da6f510"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_moonshine_event"
+			"iMapID" "int" "1245192"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "3e734dbb-9fb4-4d16-a79e-af8066c8ebc9"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1e5e35ed-724d-46d6-b9a1-8b1dd21a156b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_millstone_event"
+			"iMapID" "int" "1245193"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6536c132-a095-42db-bb93-6dfc2d7ae649"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "cb71ddc3-a721-4c5b-b68d-d5389ef07130"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_viaduct_event"
+			"iMapID" "int" "1245186"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "d4ad76a7-317f-48fc-a028-77a4e14ce07d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d02e611c-5b0a-4ed1-939a-d48b8a87dd9d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_manor_event"
+			"iMapID" "int" "1245185"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "ec81706f-c7ee-489c-b2d9-a967d850451d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "4683cd87-77e6-4783-893a-3098d189ad4e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_harvest_event"
+			"iMapID" "int" "1245184"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8210fbb6-9ae9-47bb-ac3a-e8614aeb3f93"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "720cfb11-301f-4269-8337-d74a468dc2b9"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_lakeside_event"
+			"iMapID" "int" "1245187"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f7e1ddf8-f53c-49a7-ba3d-c9c62ef5c851"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "10fc720b-a68f-4e88-9e28-e05c6806eb0d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_hightower_event"
+			"iMapID" "int" "1245188"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "9d09cecf-0ab4-4534-a33c-6b90644400e7"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a09e73c2-e9b3-43ee-ab61-b7ab7512b9ad"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "sd_doomsday_event"
+			"iMapID" "int" "1245189"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "b9d493e0-a432-4311-b502-4ae5c4227fac"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "fc1cec2d-3473-4117-810d-00dcdf320f83"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "rd_asteroid"
+			"iMapID" "int" "720896"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8fa8adc7-2ef6-498e-8b68-18a42f03045e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a717b381-bfe7-4663-91c3-a266dfc5efd1"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_foundry"
+			"iMapID" "int" "786432"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2de37839-2033-447a-bc35-8e258381cf0d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "045e7448-9aea-44ae-a9ea-7e073494fbc2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_gorge"
+			"iMapID" "int" "786433"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "d9229b68-675a-4621-aadd-0d7f861efe6e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2fea340d-9486-445d-9d1f-4b98a62d98d5"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_thundermountain"
+			"iMapID" "int" "786434"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "00d16cac-6202-4ae7-9db8-d1f3fb601bb8"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c4c901bd-4afb-4b9d-9382-152a7651851c"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_hellfire"
+			"iMapID" "int" "786435"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7f270f8f-b7db-48e9-94dd-bc95be1ba3e0"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "4cf06a05-902b-4c38-8118-135113955065"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "mvm_ghost_town"
+			"iMapID" "int" "5832704"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f6b9997d-82c7-42ac-8d86-c68496692fe2"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d7eb0c20-3395-48d9-b27c-4ca20d22168e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "mvm_mannhattan"
+			"iMapID" "int" "5898240"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f5eb3579-5036-455b-9afd-1fb7ac3d7953"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "be580d89-1bb1-47a3-8a50-cf0476218cc6"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "mvm_rottenburg"
+			"iMapID" "int" "5963776"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e29e5a89-cf66-4cfb-ac5f-d199f48a7c7a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f755c5ae-beb7-4e6e-ade2-2dd18708a797"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "mvm_bigrock"
+			"iMapID" "int" "6029312"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2420b459-034f-4ee9-b788-294933e921e5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "dfdf3ddb-4b1b-4a02-a4b4-2a9a2777727a"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "mvm_decoy"
+			"iMapID" "int" "6094848"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "1ca15555-3bd6-4601-a39d-48ca71050759"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c1d41ab6-52ec-455e-a77d-cbe0d5650561"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "mvm_coaltown"
+			"iMapID" "int" "6160384"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e9ad6dd5-7bfb-4b5f-957e-b5e15f0e3fcf"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "feba77f1-5340-4c30-a9cd-a34a24c5e64c"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "mvm_mannworks"
+			"iMapID" "int" "6225920"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "dda1f46e-4474-4959-a505-77f9b2549382"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "da64906a-c5a3-4f06-a866-f17311c5f970"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "tr_dustbowl"
+			"iMapID" "int" "6291456"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a558ac0b-fd5f-4d1f-a6ed-6c129b8f80d7"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "3e6104a2-2990-4075-ba8a-4a120b182ea9"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "tr_target"
+			"iMapID" "int" "6356992"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0146353d-ea57-4180-9f59-73fdd0dff4d3"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "263300b0-7a2c-4247-a1d1-54f549731d30"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_maple_ridge_event"
+			"iMapID" "int" "1245194"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "743a8d9f-2302-40f4-8328-fd94d3cb0f47"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "092ed5dc-4f36-4a87-a52b-97eb61e1a927"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_fifthcurve_event"
+			"iMapID" "int" "1245195"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a0e8d5ea-4fc3-4a26-963a-a3c53fd45e20"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d4d1feec-68c9-4323-b9dc-456727ed31ae"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_pit_of_death_event"
+			"iMapID" "int" "1245196"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "48574663-08e2-4526-855e-1974f949b8dc"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "eca990f7-f0c3-4733-bdec-0f6da05b93fa"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_mercenarypark"
+			"iMapID" "int" "6619136"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e715fb7e-198a-4a99-9d01-dd18bb82f7d5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "392cfab6-8133-412c-9517-1da1cd39a946"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_mossrock"
+			"iMapID" "int" "6684672"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e0c4f7ce-1f38-4b7d-89b2-8d6c5c643d62"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "01c444c7-5ba9-4c80-86ac-8c8ed96675fa"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_lazarus"
+			"iMapID" "int" "6750208"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "62556e60-0d00-46d6-aed5-56b4ffa29add"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "10ed9e30-0864-45b4-ab26-bf400005f639"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_bananabay"
+			"iMapID" "int" "6815744"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "cd445d56-63f8-4b80-af6c-25523048d93b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "25366f64-6602-41d6-ae1b-a8b7c7c4a5bb"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_enclosure_final"
+			"iMapID" "int" "6881280"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "b080c9bd-396f-4376-8ea8-02cd5d936496"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "4a57d403-0bbd-4e7a-b06e-ccb5269c3ae6"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_brazil"
+			"iMapID" "int" "6946816"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f8303a7f-9ed2-4fa9-954a-89e96381a2d1"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "29200941-421e-45a0-b38c-64ccb5c96d3e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_bagel_event"
+			"iMapID" "int" "7012352"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0c433f6c-7cfe-4c86-b0cf-f5e894b92ff8"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "547474f4-8c36-418d-87fc-1e5618490c6b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_rumble_event"
+			"iMapID" "int" "7077888"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "1b996b6e-b5c0-4266-a372-ec4e1b0e9475"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "3c506b96-bfcc-4c84-91ef-407d4a340ccc"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_monster_bash"
+			"iMapID" "int" "7143424"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "104d81aa-f0b8-4776-8d15-d93d2c39903e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "02a35f38-1a88-41e0-aafa-e9b3506b175d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_slasher"
+			"iMapID" "int" "7208960"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "987bae38-203a-4c3b-a3fc-f1d1863bd5ee"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "af96294b-51ad-4215-8fcd-335b86bc85e6"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_cursed_cove_event"
+			"iMapID" "int" "7274496"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "56d70fba-5a02-4c06-8043-2fe1cdd4cc57"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "95dde37e-dee8-4ebd-9189-3f8d7e7b2a5f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_slaughter_event"
+			"iMapID" "int" "7340032"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "30b981e4-8d25-443d-aecc-68afcb32c6fd"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "afe0f428-9a36-4ee9-88a3-2f899a3c16c3"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_precipice_event_final"
+			"iMapID" "int" "7405568"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "9268ba44-b514-4bbb-8304-aeb3be5c6ee3"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "10a9ff7f-e9b2-457b-aa7b-7fcdb44904f5"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_megalo"
+			"iMapID" "int" "7471104"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "62b8d4b1-b8c6-4661-bb31-e247a114b678"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "4b58932e-6b51-46cb-95df-57fe00324edd"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_hasslecastle"
+			"iMapID" "int" "7536640"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "dec5f2b3-928c-4640-84ab-64bfd98e4fc5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f6cfb41c-53c7-409f-a752-cf69b8550e95"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_bloodwater"
+			"iMapID" "int" "7602176"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0ada9439-5904-46c6-b32e-66e550b47792"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "0ef15e92-92b6-40b7-b661-1a4caa39926a"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_undergrove_event"
+			"iMapID" "int" "7667712"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "dbac0dc4-9af3-4260-97b7-93246ae0f98d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "0587d2ad-e3c2-4f79-9323-cb6454b70c92"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_pier"
+			"iMapID" "int" "7733248"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "cd949e77-a6f7-4122-9124-8efd1513191e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "85d6fec7-dcd4-4e6a-a0c6-db00007334d0"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_snowville_event"
+			"iMapID" "int" "7798784"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0dce1c69-449d-4403-91d3-66ca6fd4aa35"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "89b2f5b8-f165-4eb9-b201-25206496e9dd"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_snowfall_final"
+			"iMapID" "int" "7864320"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "bf5b755f-d956-4ce7-9ef2-95d771abc5b3"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2ab77fc8-546a-499c-9a6e-9febbaf2dee0"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_wutville_event"
+			"iMapID" "int" "7929856"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "3b053457-281e-4571-9dfb-7a4d16464169"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "ca4a6a20-f743-426d-a8d8-22249af59e09"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_farmageddon"
+			"iMapID" "int" "7995392"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "3c9ed91a-dc59-459b-bbd0-c8a2a280af6e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "acb2e03a-3bc0-4e89-a8cf-36abda4ac484"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_los_muertos"
+			"iMapID" "int" "8060928"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "ff77243f-b62b-4397-8698-78e58197895c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "6062ac73-24dc-454e-9175-3e93695b41f6"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_ambush_event"
+			"iMapID" "int" "8126464"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6f715d4c-a0c2-4c05-9289-303cba68da6e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "4a0b3b45-f6c2-412a-b6d3-8d6928ad543a"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_terror_event"
+			"iMapID" "int" "8192000"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "84553860-885a-4d3c-8074-c41d105ad74d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a662dceb-7ade-4ba1-a505-2965a6c516ab"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_lumberyard_event"
+			"iMapID" "int" "8257536"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "ca07cc13-1747-4983-9750-6f64fbf65599"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5e78a254-c193-4236-b9f7-a30bb9ad0086"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_synthetic_event"
+			"iMapID" "int" "8323072"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "4089adda-251e-4b06-8eac-bcbc34ba6648"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a45d00a1-a462-415f-88b1-a4520a03984b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_coal_event"
+			"iMapID" "int" "8388608"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "3132d504-f48e-4e15-ab2b-9f591678cf20"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "57db9f42-e6fe-4bf9-8484-44b1d39a46c5"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_breadspace"
+			"iMapID" "int" "8454144"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6531f068-18f4-4d70-a4f0-7660c1bfa66f"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "fa0a1360-958e-4ffc-b970-682a7ac92a07"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_chilly"
+			"iMapID" "int" "8519680"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "24c6aa59-e447-4d72-8519-f5587f73183a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "89e5d18f-1349-4758-a17e-e93d3307b864"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_cascade"
+			"iMapID" "int" "8585216"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "533afc3f-356d-42fe-86ab-caca62751131"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a72d16e5-1430-48d3-9f81-bd9ea95e6f4c"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_altitude"
+			"iMapID" "int" "8650752"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e49fd57a-caba-4d55-873a-30222a1368d9"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a73c4fac-755e-4f2a-a5a5-b4b3dbd84d8e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_doublecross_snowy"
+			"iMapID" "int" "8716288"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6fc798f1-5d01-450a-95cb-945ca0a007ff"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "4a86304f-8eca-437e-8019-d924786016ee"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_sawmill_event"
+			"iMapID" "int" "8781824"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "1fc1f346-8aaf-4798-88fe-188c705ec181"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "7391067d-331e-4112-9a8e-c5ee41c08e22"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_helltrain_event"
+			"iMapID" "int" "8847360"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6067f2ed-3c6e-40f3-9e48-7c90142406d9"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5391f767-0d01-4ddb-9783-7b166d105a29"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_hacksaw_event"
+			"iMapID" "int" "8912896"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7233fe26-e50e-4b33-a0f1-03342739040b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5068b4ec-5aca-493b-a287-67a627408c25"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_crasher"
+			"iMapID" "int" "8978432"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "9ae5bb23-2beb-487f-b0bc-73748da875e2"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a972cd69-2a68-4c36-a4fb-599879c41a74"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_sludgepit_event"
+			"iMapID" "int" "9043968"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7f65e193-d4cd-4af6-ab9a-3efcc3c4fc8e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f7c0f765-3e7b-4928-8e81-b8e83972772e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_spookeyridge"
+			"iMapID" "int" "9109504"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "735f70b3-004c-43c7-a265-3204ed704268"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "add2d780-9872-4568-95a2-803fce65376e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_frostwatch"
+			"iMapID" "int" "9175040"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2c5ef1ac-aabc-4aa7-9e6a-ebb120442ca2"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d015cd58-6b48-48bd-a22b-dbf539c1ded8"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_frostcliff"
+			"iMapID" "int" "9240576"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2c050951-4b24-43ec-a868-aa79ce5b4b55"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "82167cf6-4c52-49b2-9b3c-bf36e8b3aebd"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_rumford_event"
+			"iMapID" "int" "9306112"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a8c995ec-9bf8-43b4-b705-919d2ab529e6"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "dbfd42f3-4f24-40a8-8403-2b45be06584f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_frosty"
+			"iMapID" "int" "9371648"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "bebf99ef-0d65-4656-bab9-df2faf51d3bb"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "fcd8f48c-bc88-4777-ba83-9d662103bee6"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_gravelpit_snowy"
+			"iMapID" "int" "9437184"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "18943d2d-fd81-4ca2-ba70-1962f0ef1d5c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "dfefd5f2-0de7-4fbe-8c11-a14fbe879f93"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_sharkbay"
+			"iMapID" "int" "9502720"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "cefe1011-3454-4722-ba9f-6d545cbcb7ec"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e9355c18-1122-4799-b8a4-a38267957a8e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_rotunda"
+			"iMapID" "int" "9568256"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "98ad01db-c7e1-45c6-a57b-079c79166ff8"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "9d0bb88f-75ae-4c34-aa68-34adc38e4b9e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_phoenix"
+			"iMapID" "int" "9633792"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "08c35460-a221-4b2a-b5c3-3d3e51cd88f1"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a57f6bba-9934-4368-9a43-34c42c9c45ac"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_cashworks"
+			"iMapID" "int" "9699328"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "b7e090b0-bebe-4b58-93f0-95ed1a650b04"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "db70a876-9f46-4582-85b3-69e3e916c9e2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_venice"
+			"iMapID" "int" "9764864"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e2d317d6-f267-4052-adb4-4e394695ec87"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c8db45fe-35b5-45f2-9361-6a18aa6f8492"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_reckoner"
+			"iMapID" "int" "9830400"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0cd9fe5f-7b77-4099-bf94-0f5a9beadc3b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a4185057-8bfc-45f1-9343-e39026826f86"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_sulfur"
+			"iMapID" "int" "9895936"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "920d5a2d-ee32-4d79-b696-28ae63aa0260"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "63a6c9fe-144e-4414-adba-b03162bafd44"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_hardwood_final"
+			"iMapID" "int" "9961472"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "58c09bb9-d861-4f36-836b-8a74d0afc297"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "096a8697-cc32-4390-b3e6-15662d5894c0"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_pelican_peak"
+			"iMapID" "int" "10027008"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "25b7abd1-6ac7-4cf4-a732-d8f9519d96cc"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5958ebb7-64a6-47fd-814a-79865595f580"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_selbyen"
+			"iMapID" "int" "10092544"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "06879e59-8a7d-4534-a505-767a5e1994ef"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d135276c-721e-4c9d-9528-f0920e440ff5"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "vsh_tinyrock"
+			"iMapID" "int" "10158080"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "3f95bfc6-6fdb-4bda-a017-586c0169b5d5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "6c2473c5-faa5-45d5-ae4b-80a3d9604a13"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "vsh_distillery"
+			"iMapID" "int" "10223616"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e6df8424-0bb2-462a-9997-0aad99246c17"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2ed28db2-ff3d-4b44-8f4f-d8ddc23d542b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "vsh_skirmish"
+			"iMapID" "int" "10289152"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "22bda76d-1cf6-4250-a60b-d41cb33856fe"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "56324934-0bdf-45cd-8872-455cbddb46ab"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "vsh_nucleus"
+			"iMapID" "int" "10354688"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "1587cb22-83ed-47df-815f-4f9665645f87"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1960dcf9-ad57-450c-b542-a60b2bbbd063"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_perks"
+			"iMapID" "int" "10420224"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2eba029a-c187-432d-bdf0-6ed865ce1a0b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "3b1f4639-043c-4cd9-acb6-f2c69c171b5a"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_slime"
+			"iMapID" "int" "10485760"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "cd141569-2c3c-4d3b-adeb-bafcaf703462"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "960638a9-82d7-4b38-ab48-4b6782ff6034"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_lavapit_final"
+			"iMapID" "int" "10551296"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "aa474abe-8369-4504-89da-910ef556bcac"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "cceeb0db-a134-4532-8ebf-1d8672969b35"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_mannsylvania"
+			"iMapID" "int" "10616832"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "accf4037-d73c-4a60-98bf-649fec5516e9"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d7d27c48-c38d-46b1-b0be-90e920e3402c"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_degrootkeep_rats"
+			"iMapID" "int" "10682368"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "1bf2dc56-ba89-4217-a0c4-6c0e28b8db4d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c4a2b4b2-c995-487d-8961-7653f367a401"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_spineyard"
+			"iMapID" "int" "10747904"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "72fed656-f1ec-4888-92d1-5bdc1bcf6812"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f4f3daea-632a-4b2f-8223-d2687f127f0f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_corruption"
+			"iMapID" "int" "10813440"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f9ee4d94-2458-49a8-8e8e-4aedf136e581"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "76ee8f6b-72e1-4014-98e4-712fc52b2d9c"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "zi_murky"
+			"iMapID" "int" "10878976"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "81c13855-df33-4d09-bcba-058b466e6bee"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5bcacc64-1805-4571-9ac3-a4dddd39df2f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "zi_atoll"
+			"iMapID" "int" "10944512"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "762d4be2-8b49-4f8d-a9fc-3c42a1f7b33f"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2abb68ce-761c-430a-bac3-9d8ff2a1dce2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "zi_woods"
+			"iMapID" "int" "11010048"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "9e3eec2e-cbd0-4c1e-bad1-98368868274c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2c16b6b3-2da3-4182-90c2-d56649a6e487"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "zi_sanitarium"
+			"iMapID" "int" "11075584"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7eafab3b-69ed-4878-9f04-728f37ab9c43"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "8b34b1d1-2c64-440f-a61c-fc44df859472"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "zi_devastation_final1"
+			"iMapID" "int" "11141120"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "9d9975ae-fec1-4bea-ba41-357b0533aab2"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "ad64219f-d8bf-4de9-97ad-3bc8de2f8cb3"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_snowtower"
+			"iMapID" "int" "11206656"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "34478f0f-1f60-4aa2-8a90-6376d50234dc"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c5ade091-81b6-4cd3-bb27-61585c152e24"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_krampus"
+			"iMapID" "int" "11272192"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2a0467eb-203e-4d22-9145-4f57b9496bfc"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2778df38-95e4-447b-b5e7-23c7285c6f8f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_haarp"
+			"iMapID" "int" "11337728"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "a1404332-970d-49c5-84e5-7691cd33dc2d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2db34e2f-b873-4d3e-b9c0-adfdfa4a6b14"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_brew"
+			"iMapID" "int" "11403264"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "aa6b4880-e5eb-45fd-954a-ac7b92788a90"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e47ac724-8710-48d0-9e9b-e078233d7b8f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_hacksaw"
+			"iMapID" "int" "11468800"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "9ff8932a-544f-49b0-8d37-649004cc1af6"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "64edf3d5-5b95-49c0-b6be-cce0964e1218"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_turbine_winter"
+			"iMapID" "int" "11534336"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "13840ef9-89ab-4284-8d0b-b4a4e12f00a0"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "9594a232-496c-4f14-b8b7-cdafd38b1e1b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_carrier"
+			"iMapID" "int" "11599872"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2e56e08b-6289-4021-b8aa-1299375d68c1"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5b92cfd0-cb8f-4395-8750-c56d33d82a38"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_galleria"
+			"iMapID" "int" "11665408"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7fca7aab-c63a-4955-bb5a-c4268818d0dc"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "7bdf8d62-0ed5-4e02-a4eb-0c4d17169dc8"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_emerge"
+			"iMapID" "int" "11730944"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "52d87e51-ff52-46f6-aad3-4d8e560d7d0b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "0e8c994a-29b8-44b8-bbb8-20d5fd536bab"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_camber"
+			"iMapID" "int" "11796480"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "b181419e-a601-403d-8e2f-c17cd6ccc0b5"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "938e98a6-7856-4baf-889d-81c12738f46c"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_embargo"
+			"iMapID" "int" "11862016"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "11b339d2-f218-4987-99ad-c77880f4706d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "ff502871-9174-4eb6-baf3-56118fae95eb"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_odyssey"
+			"iMapID" "int" "11927552"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "adb2e165-c2f5-425d-8cbd-29788fa85402"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1fa028d4-7269-403b-aeff-b0c8249a9c2c"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_megaton"
+			"iMapID" "int" "11993088"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "43e3bc6c-0a26-4abb-a168-6136ebbf4f98"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "617e2b5e-ca02-4497-946b-3432a0209216"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_cachoeira"
+			"iMapID" "int" "12058624"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "af1545d0-d9c9-46ca-abb2-c5f3e2118e15"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "fdde6a40-171a-4076-89d8-073c34c608cd"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_overgrown"
+			"iMapID" "int" "12124160"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "4ef685e8-1d0b-45d3-a867-c4a11ff5e521"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "01531745-9c84-4f81-98af-ef301134ac29"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_hadal"
+			"iMapID" "int" "12189696"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f54acece-ac58-49b1-9fe6-51a461e05513"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f03770e7-045c-4c3f-b864-0a42410924a2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_applejack"
+			"iMapID" "int" "12255232"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f726a443-0002-4709-a450-b96fb259501b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "186ca5d7-d4e8-4ad1-838e-26fe1d5bf3c2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_atom_smash"
+			"iMapID" "int" "12320768"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e11de03a-003e-4c17-ba13-920c9a5ef0f4"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "edb54e31-a3ec-4202-bf27-5f48d04ecc85"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_canaveral_5cp"
+			"iMapID" "int" "12386304"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "43bfb198-9f2c-4c54-85b7-75b00dab0282"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f97bf5e1-ef10-4785-ba13-769db2ecbe0d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_burghausen"
+			"iMapID" "int" "12451840"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e4214c39-9b88-4272-909a-ea427b0cf291"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e3826d5d-880b-40f8-95d2-9c1964456af9"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_toxic"
+			"iMapID" "int" "12517376"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "94b914d2-4564-4587-84b2-2a2569379c1f"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "8320fa54-1759-4282-be1d-cd2bb39c80d2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_darkmarsh"
+			"iMapID" "int" "12582912"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "5c0645ea-f354-4ea3-8196-f22eeef7de5a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e52431fe-ebbf-47e1-9c54-08919d204c26"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_freaky_fair"
+			"iMapID" "int" "12648448"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "c6346b75-b9d3-451f-b4c3-1ec4f4a8e99a"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d52edd4a-9b78-4bf0-8bbd-ac8ba3945ebb"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "tow_dynamite"
+			"iMapID" "int" "12713984"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "962c30b5-3f55-44ac-ab3c-4e46ab0366cd"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "9c2d3bcf-9018-4353-a809-2777215d0973"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_circus"
+			"iMapID" "int" "12779520"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0e6ccfbb-0c4c-401c-b30f-e700a1fa8e29"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "6721678e-1830-4bd4-9ab2-5cf80bcec546"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "vsh_outburst"
+			"iMapID" "int" "12845056"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "74b6d8d3-40b9-4376-8767-d46908833474"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "541d3568-b6ab-4d80-a87a-f3acac89fe5a"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "zi_blazehattan"
+			"iMapID" "int" "12910592"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "bd6683e0-7292-400f-a5ed-d4f311a4d79c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "3c43bf0e-b01c-4b08-a574-52eff7185440"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_overcast_final"
+			"iMapID" "int" "12976128"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "ad34881f-1c4b-4c7c-ba49-fa717eeeee88"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "69426b7e-6490-4334-bb02-35f9185f169e"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_fortezza"
+			"iMapID" "int" "13041664"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6c3df13a-9b7d-4714-b829-545f6ea509c6"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "10f9b21f-567c-4761-9301-cae6a1a4753b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_penguin_peak"
+			"iMapID" "int" "13107200"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "b29fcb40-74bf-4dc0-8d5a-dea440636c36"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "3bc57a6d-ade1-4e8e-81e5-7d108e4300a4"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_patagonia"
+			"iMapID" "int" "13172736"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "c61565e2-482b-4427-af62-1a89543651c9"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "2bd4383a-45e5-402a-9fad-d0f53fa0bbec"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_cutter"
+			"iMapID" "int" "13238272"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7a710850-4fce-430d-bc53-dd3cafb1e4ef"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1fb45c0e-f6f2-4dc7-99cf-0430595377d1"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "vsh_maul"
+			"iMapID" "int" "13303808"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "05fad7d0-7da5-48a1-9df7-0155018defd8"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "bbf074fb-a64b-4305-b590-0191aeb13555"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_citadel"
+			"iMapID" "int" "13369344"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "b9e08a05-987a-4977-b76f-d681096b0386"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "684cc567-0227-4725-b7c6-76aacf4b7d64"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_aquarius"
+			"iMapID" "int" "13434880"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "d16124a8-3b61-44a3-82d2-ce273c729d6b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "514e8dd0-35b1-4c79-9ed5-aed1fdc84214"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_fulgur"
+			"iMapID" "int" "13500416"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "030721b8-4c44-44ad-8387-7d3acd882c9c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "383f74a0-5457-42d2-a974-035ec05694cc"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_cargo"
+			"iMapID" "int" "13565952"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6cffcf02-0a61-4eee-9f14-bb7e59aeaffe"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "b99eae5f-ceea-4208-a245-4879fcc57a67"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_conifer"
+			"iMapID" "int" "13631488"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "cce4d5a1-5bee-40ad-a9a1-1d305ad8719c"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d8c979a2-ff5f-4df7-9aa4-cb14ad52dc11"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_boardwalk"
+			"iMapID" "int" "13697024"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "87065090-3a35-435d-b7ec-0d4bd355835e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5d978818-b1c0-4bce-a420-0a9d7d74abdc"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_blowout"
+			"iMapID" "int" "13762560"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0fe6c726-8f04-4079-8bbf-4722896dfcea"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "cd883848-ac41-437a-80d1-cbba4163e9b2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_mannhole"
+			"iMapID" "int" "13828096"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "c0e42e53-c86b-413a-9931-21d4df955d89"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f3045571-41f8-42ab-a68a-0386d4e550b9"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_demolition"
+			"iMapID" "int" "13893632"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "c0864015-1484-42dc-8c18-f4c5e0e0aeec"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "678eabce-d946-4597-bb06-afcc36b0796c"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_pressure"
+			"iMapID" "int" "13959168"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7451ed42-71e3-4196-bf9e-a2555e9c0da0"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5ff4e62c-f352-43d7-b775-f880cc5d7ef8"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_cowerhouse"
+			"iMapID" "int" "14024704"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e3d03910-7c67-4e7b-bb8d-ee6a61aa86fe"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e1eeddcc-2057-42e0-90a4-2ec1fb5e1d57"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_dusker"
+			"iMapID" "int" "14090240"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8dc8ddf0-f30f-4a3f-842c-d6609f816946"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "0ddfe26c-4d20-4e2b-badc-b7401621038f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "arena_afterlife"
+			"iMapID" "int" "14155776"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "9e2beec1-04d2-42e3-a941-1d5b44e2954b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "8cdcc113-3f90-4fa6-80f0-31b8dd591137"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_doublecross_event"
+			"iMapID" "int" "14221312"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "0c5e6637-3231-4d1a-8d7a-a6934f1b5a02"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "5b4d7bb6-2304-4bab-b634-3dff3b52ca93"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "htf_marshlands"
+			"iMapID" "int" "14286848"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8347bd33-8e84-470d-a9ef-0de1731eb217"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e97d8e54-f695-4032-8d7a-1c68c5122d32"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pd_nutcracker"
+			"iMapID" "int" "14352384"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "8ef30c51-bd07-462b-ae66-a885ec7f3a5d"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "760abcfd-e7e5-4b8f-bbf3-4c09d00d73c9"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cppl_gavle"
+			"iMapID" "int" "14417920"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "afb59673-abd2-4362-b81a-8c9bad0a48fd"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "1e223637-c178-404e-a9a0-46dafb86ff50"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_sidewinder"
+			"iMapID" "int" "14483456"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "76981743-ab99-4148-afdc-29d30034f351"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "09d7212e-e8fa-4277-bc26-57b876bf3045"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "2koth_abbey"
+			"iMapID" "int" "14548992"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f62e0dea-3330-4235-abf7-5ac4f09e537b"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "ab93857a-86f6-4c61-b562-0e93e134fd8a"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_winter_ridge"
+			"iMapID" "int" "14614528"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "034e37a0-effb-4bb5-81b2-1a2960be4b7f"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e781b525-a897-419c-8910-f9892b4c0f4f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "plr_matterhorn"
+			"iMapID" "int" "14680064"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "7f63d2ac-b5e4-4210-8f22-c4532f31a1cc"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "e223d00e-c24d-4373-97d7-eff0c2ec8490"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_dryfield"
+			"iMapID" "int" "14745600"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e7b57ea4-f0ab-4a1d-97d8-c6b2f46710a6"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d70bbaf0-46c3-482e-b6d9-00eb4934f329"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_camp_saxton"
+			"iMapID" "int" "14811136"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "e9907a4c-fcf8-4a60-a455-6991246f3003"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "0a362c5c-e41e-46fb-8652-5a9db8153bb4"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_shorelight"
+			"iMapID" "int" "14876672"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "4403c049-637b-4f44-b1ae-7ba6f694bdb7"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "fa3a98a7-a2ec-4d89-92e4-7a7fc6a45e31"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_redwood"
+			"iMapID" "int" "14942208"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "132438c6-bc6b-43d8-90ba-8e9c26218561"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "80db09a6-1423-416b-9e62-35c778f45381"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_premuda"
+			"iMapID" "int" "15007744"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "d4eabfb4-33e1-4c9c-93f7-45f37bb9c705"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "25cba7ca-617a-4339-af55-7ab59f5e14d2"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_mojave"
+			"iMapID" "int" "15073280"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "bbef1aa5-4634-4ec2-9c7e-d77c7123cf88"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "d9a8e367-652c-44a4-a524-2ad72da2261b"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_holyhell"
+			"iMapID" "int" "15138816"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "532f3b7a-913f-4031-b967-11f18e75bfef"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "7d0c72c3-c980-4298-9f9c-775e18d338c4"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_aridpass_event"
+			"iMapID" "int" "15204352"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "604b64ac-b818-4508-b070-ab0901ca2faf"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "045880f4-dabc-45d7-9b59-381972ae1d64"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_trainsawlaser"
+			"iMapID" "int" "15269888"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "28b05a07-be61-43e2-8ffa-a39d2dfd370f"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "44e31c5b-1c24-4b07-b60d-c87ffe1945ba"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "ctf_medi_evil"
+			"iMapID" "int" "15335424"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "9c0b4045-adcc-4a32-be34-864532a45e9e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "6acf8a09-0ec2-427f-8f97-8e54303af931"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_wildcat_event"
+			"iMapID" "int" "15400960"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "6942f1bf-89bc-420b-a06f-d4f881fc46be"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "f1c80b9a-9bbf-4497-bd4d-40f1f7ae31ed"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_permafrost"
+			"iMapID" "int" "15466496"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "c378f371-650f-4267-acdc-53c3f266b624"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "bf37307b-345a-41ab-89fb-46ad47248f5d"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "pl_sawtooth"
+			"iMapID" "int" "15532032"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "f053daaf-4e49-4fb8-b0a9-38c52a5ee1a3"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "a1bd66dc-4072-412b-b3fc-ad9625ea8736"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "cp_outpost"
+			"iMapID" "int" "15597568"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "917368f7-15bf-43b1-a1a9-b7785c0a5fdb"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "05493755-c4ac-48ef-8801-1dba4d1bb86f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_fjord"
+			"iMapID" "int" "15663104"
+			"iNumberOfRounds" "int" "0"
+		},
+		"MapStats_t"
+		{
+			"id" "elementid" "2f9f9161-f935-4d67-aad4-3f1a825c522e"
+			"accumulated" "RoundMapStats_t"
+			{
+				"id" "elementid" "c572759c-fed5-4099-a4a6-894758a37d1f"
+				"iPlayTime" "int" "0"
+			}
+			
+			"comment: mapname" "string" "koth_databank_snowy"
+			"iMapID" "int" "15728640"
+			"iNumberOfRounds" "int" "0"
+		}
+	]
+	"iTimestamp" "int" "1896335221"
+	"iVersion" "int" "0"
+	"SteamID" "int" "190817665"
+}
+
