@@ -47,31 +47,63 @@ public:
     
     void ApplyModifiers(CTFPlayer *pPlayer)
     {
-        // Load Modifiers
+        // 0. Load Modifiers
         KeyValuesAD kv("SpyModifiers");
         if (!kv->LoadFromFile(filesystem, MODIFIER_FILE, "GAME"))
         {
             return;
         }
         
-        CUtlVector<CUtlString> &tags = m_Tags[pPlayer->entindex()];
-        for (int i = 0; i < tags.Count(); i++)
+        // 1. Remove all existing modifiers
+        FOR_EACH_TRUE_SUBKEY( kv, pAny )
         {
-            KeyValues *pModifier = kv->FindKey(tags[i].Get());
-            KeyValues *pAttributes = pModifier ? pModifier->FindKey("attributes") : nullptr;
-            if (!pAttributes)
-            {
-                continue;
-            }
+            KeyValues *pOld = pAny->FindKey( "attributes" );
+            if (!pOld) continue;
             
-            FOR_EACH_VALUE(pAttributes, pAttribute)
+            FOR_EACH_VALUE( pOld, pAttribute )
             {
-                pPlayer->AddCustomAttribute( pAttribute->GetName(), pAttribute->GetFloat() );
+                pPlayer->RemoveCustomAttribute ( pAttribute->GetName() );
             }
         }
         
-        // Weapons remember old attribute values. Make them look again.
+        // 2. Multiply together total modifications
+        KeyValuesAD totals ( "totals" );
+        CUtlVector < CUtlString > &tags = m_Tags[ pPlayer->entindex() ];
+        for (int i = 0; i < tags.Count(); i++)
+        {
+            KeyValues *pModifier = kv->FindKey( tags[i].Get() );
+            KeyValues *pAttributes = pModifier ? pModifier->FindKey( "attributes" ) : nullptr;
+            if (!pAttributes) continue;
+            
+            FOR_EACH_VALUE( pAttributes, pAttribute )
+            {
+                const char *pszName = pAttribute->GetName();
+                float flSoFar = totals->GetFloat( pszName, 1.0f ); // base value
+                totals->SetFloat( pszName, flSoFar * pAttribute->GetFloat() );
+            }
+        }
+        
+        // 3. Grant Totals
+        FOR_EACH_VALUE( totals, pTotal )
+        {
+            pPlayer->AddCustomAttribute( pTotal->GetName(), pTotal->GetFloat() );
+        }
+        
+        // 4. Weapons remember old attribute values. Make them look again.
         TFGameRules()->FlushAllAttributeCaches();
+    }
+    
+    void RemoveUnique( CTFPlayer *pPlayer, KeyValues *kv )
+    {
+        CUtlVector< CUtlString > &tags = m_Tags[ pPlayer->entindex() ];
+        for (int i = tags.Count() - 1; i >= 0; i--)
+        {
+            KeyValues *pModifier = kv->FindKey( tags[i].Get() );
+            if ( pModifier && FStrEq( pModifier->GetString("rarity"), "unique" ) )
+            {
+                tags.Remove(i);
+            }
+        }
     }
     
     bool AddModifier(CTFPlayer *pPlayer, const char *pszTag)
@@ -80,6 +112,12 @@ public:
         if ( !kv->LoadFromFile( filesystem, MODIFIER_FILE, "GAME" ) || !kv->FindKey( pszTag ) )
         {
             return false;
+        }
+        
+        // Remove previous unique if applicable
+        if ( FStrEq( kv->FindKey( pszTag )->GetString( "rarity" ), "unique" ) )
+        {
+            RemoveUnique( pPlayer, kv );
         }
         
         m_Tags[pPlayer->entindex()].AddToTail(pszTag);
