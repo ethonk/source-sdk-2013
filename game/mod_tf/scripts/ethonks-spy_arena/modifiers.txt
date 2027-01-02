@@ -3,6 +3,7 @@
     "movement_common_speedbonus"
        {
        	"name"		                    "Swiftness"
+       	"tagline"                       "Move {move speed bonus} faster."
        	"rarity"	                    "common"
        	"attributes"
        	{
@@ -13,6 +14,7 @@
     "movement_rare_speedbonus"
     {
     	"name"		                    "Happy Feet"
+    	"tagline"                       "Move {move speed bonus} faster."
     	"rarity"	                    "rare"
     	"attributes"
     	{
@@ -23,6 +25,7 @@
     "cloak_common_earn"
     {
         "name"			                "Invis Watch"
+        "tagline"                       "Grants the Invisibility Watch."
         "rarity"		                "common"
         "grants"		                "watch"
         "only_without"	                "watch"
@@ -31,6 +34,7 @@
     "cloak_common_recharge"
     {
        "name"                          "Quick Cloak"
+       "tagline"                       "Your cloak refills {cloak regen rate increased} faster."
        "rarity"                        "common"
        "grants"                        "watch"
        "attributes"
@@ -42,6 +46,7 @@
     "cloak_rare_recharge"
     {
         "name"                          "Overclock"
+        "tagline"                       "Your cloak refills {cloak regen rate increased} faster."
         "rarity"                        "rare"
         "grants"                        "watch"
         "attributes"
@@ -53,6 +58,7 @@
     "cloak_rare_duration"
     {
     	"name"			                "Deep Cloak"
+    	"tagline"                       "Your cloak lasts {cloak consume rate decreased} longer."
     	"rarity"		                "rare"
     	"grants"		                "watch"
     	"attributes"
@@ -64,6 +70,7 @@
 	"knife_unique_lunge"
 	{
 		"name"		                    "Lunge"
+		"tagline"                       "Each stab dashes you forward. {fire rate bonus} more time between stabs."
 		"rarity"                        "Unique"
 		"slot"                          "knife"
 		"attributes"
@@ -76,6 +83,7 @@
 	"knife_unique_charge"
     {
     	"name"		                    "Charge"
+    	"tagline"                       "Gain ramping movespeed while moving forward. Resets on stab."
     	"rarity"                        "Unique"
     	"slot"                          "knife"
     	"attributes"
@@ -87,7 +95,8 @@
     
     "knife_unique_rapidfire"
     {
-    	"name"		                    "Multi Swing"
+    	"name"		                    "Flurry of Stabs"
+    	"tagline"                       "{fire rate bonus} less time between stabs."
     	"rarity"                        "Unique"
     	"slot"                          "knife"
     	"attributes"

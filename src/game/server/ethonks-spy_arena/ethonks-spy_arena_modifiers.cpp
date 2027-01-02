@@ -6,15 +6,16 @@
 #include "filesystem.h"
 #include "ethonks-spy_arena.h"
 #include "tf_weapon_invis.h"
+#include "fmtstr.h"
 #include "tier0/memdbgon.h"   // always last
 
 static const char *MODIFIER_FILE = "scripts/ethonks-spy_arena/modifiers.txt";
 
-class CSpyModifiers : public CAutoGameSystem, public CGameEventListener
+class CSpyModifiers : public CAutoGameSystemPerFrame, public CGameEventListener
 {
 public:
     
-    CSpyModifiers() : CAutoGameSystem( "SpyModifiers" ) {}
+    CSpyModifiers() : CAutoGameSystemPerFrame( "SpyModifiers" ) {}
     
     //
     
@@ -42,6 +43,8 @@ public:
         {
             m_Tags[i].RemoveAll();
         }
+        
+        m_flNextPerks = 0.0f;
     }
     
     //
@@ -159,6 +162,121 @@ public:
         }
     }
     
+#pragma region UI
+    
+        // Text on one player's screen. Y: 0 is the top, 1 is the bottom, negative counts up from the bottom.
+    void ShowText( CTFPlayer *pPlayer, int iChannel, float flY, float flSeconds, const char *pszText )
+    {
+        hudtextparms_t text;
+        V_memset( &text, 0, sizeof( text ) );
+        text.x = -1;   // centred
+        text.y = flY;
+        text.r1 = text.g1 = text.b1 = text.a1 = 255;
+        text.r2 = text.g2 = text.b2 = text.a2 = 255;
+        text.holdTime = flSeconds;
+        text.channel = iChannel;
+        UTIL_HudMessage( pPlayer, text, pszText );
+    }
+    
+    // Fills in {tokens}. {attribute name} becomes a percentage, {console_setting} becomes its number.
+    void FormatTagline( KeyValues *pModifier, char *pszOut, int iSize )
+    {
+        KeyValues *pAttributes = pModifier->FindKey( "attributes" );
+        const char *pszIn = pModifier->GetString( "tagline" );
+        int iLength = 0;
+        pszOut[0] = 0;
+        
+        while ( *pszIn && iLength < iSize - 1 )
+        {
+            const char *pszEnd = *pszIn == '{' ? strchr( pszIn, '}' ) : nullptr;
+            if ( !pszEnd )   // an ordinary letter, copy it
+            {
+                pszOut[iLength++] = *pszIn++;
+                pszOut[iLength] = 0;
+                continue;
+            }
+            
+            char szToken[64];
+            V_strncpy( szToken, pszIn + 1, MIN( (int)sizeof( szToken ), (int)( pszEnd - pszIn ) ) );
+            
+            KeyValues *pValue = pAttributes ? pAttributes->FindKey( szToken ) : nullptr;
+            ConVar *pSetting = pValue ? nullptr : cvar->FindVar( szToken );
+            
+            char szValue[32] = "???";   // shows up if you misspell a token
+            if ( pValue )
+            {
+                V_sprintf_safe( szValue, "%d%%", RoundFloatToInt( fabsf( pValue->GetFloat() - 1.0f ) * 100.0f ) );
+            }
+            else if ( pSetting )
+            {
+                V_sprintf_safe( szValue, "%g", pSetting->GetFloat() );
+            }
+            
+            V_strncat( pszOut, szValue, iSize );
+            iLength = V_strlen( pszOut );
+            pszIn = pszEnd + 1;
+        }
+    }
+    
+    // Every perk they hold, with (x2) if it's stacked
+    void ShowPerks( CTFPlayer *pPlayer, KeyValues *kv )
+    {
+        CUtlVector< CUtlString > &tags = m_Tags[ pPlayer->entindex() ];
+        char szPerks[200] = "";
+        int iShown = 0;
+        
+        for ( int i = 0; i < tags.Count(); i++ )
+        {
+            if ( tags.Find( tags[i] ) != i ) continue;   // already listed
+            
+            KeyValues *pModifier = kv->FindKey( tags[i].Get() );
+            if ( !pModifier ) continue;
+            
+            int iStacks = 0;
+            for ( int j = 0; j < tags.Count(); j++ )
+            {
+                if ( tags[j] == tags[i] ) iStacks++;
+            }
+            
+            if ( iShown > 0 )
+            {
+                V_strcat_safe( szPerks, iShown % 4 == 0 ? "\n" : "   " );   // new line every 4
+            }
+            
+            V_strcat_safe( szPerks, pModifier->GetString( "name" ) );
+            if ( iStacks > 1 )
+            {
+                V_strcat_safe( szPerks, CFmtStr( " (x%d)", iStacks ) );
+            }
+            iShown++;
+        }
+        
+        if ( iShown > 0 )
+        {
+            ShowText( pPlayer, 1, -0.04f, 1.5f, szPerks );
+        }
+    }
+    
+    virtual void FrameUpdatePostEntityThink()
+    {
+        if ( gpGlobals->curtime < m_flNextPerks ) return;
+        m_flNextPerks = gpGlobals->curtime + 1.0f;   // refresh once a second
+        
+        KeyValuesAD kv( "SpyModifiers" );
+        if ( !kv->LoadFromFile( filesystem, MODIFIER_FILE, "GAME" ) ) return;
+        
+        for ( int i = 1; i <= gpGlobals->maxClients; i++ )
+        {
+            CTFPlayer *pPlayer = ToTFPlayer( UTIL_PlayerByIndex( i ) );
+            if ( pPlayer && pPlayer->IsAlive() && !pPlayer->IsFakeClient() )
+            {
+                ShowPerks( pPlayer, kv );
+            }
+        }
+    }
+    
+#pragma endregion
+    
     bool AddModifier(CTFPlayer *pPlayer, const char *pszTag)
     {
         KeyValuesAD kv("SpyModifiers");
@@ -181,6 +299,13 @@ public:
         {
             pPlayer->Regenerate( false );
         }
+        
+        // Feedback on roll
+        KeyValues *pRolled = kv->FindKey( pszTag );
+        char szTagline[128];
+        FormatTagline( pRolled, szTagline, sizeof( szTagline ) );
+        ShowText( pPlayer, 2, 0.3f, 4.0f, CFmtStr( "You rolled: %s\n%s", pRolled->GetString( "name" ), szTagline ) );
+        ShowPerks( pPlayer, kv );
         
         return true;
     }
@@ -209,7 +334,6 @@ public:
         
         KeyValues *pPick = choices[ RandomInt( 0, choices.Count() - 1 ) ];
         AddModifier( pPlayer, pPick->GetName() );
-        ClientPrint( pPlayer, HUD_PRINTCENTER, pPick->GetString( "name" ) );
     }
     
     void Clear( CTFPlayer *pPlayer )
@@ -242,6 +366,7 @@ public:
 private:
     
     CUtlVector< CUtlString > m_Tags[ MAX_PLAYERS + 1 ];   // a list of tags per player
+    float m_flNextPerks;
 };
 
 static CSpyModifiers g_SpyModifiers;
